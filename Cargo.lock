@@ -183,7 +183,7 @@ dependencies = [
 
 [[package]]
 name = "chatsounds-web"
-version = "2.2.35"
+version = "2.2.36"
 dependencies = [
  "async-lock",
  "chatsounds",
