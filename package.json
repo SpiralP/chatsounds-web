@@ -1,6 +1,6 @@
 {
   "name": "chatsounds-web",
-  "version": "2.2.34",
+  "version": "2.2.35",
   "private": true,
   "type": "module",
   "bin": {
