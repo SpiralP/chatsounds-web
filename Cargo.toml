@@ -8,7 +8,7 @@ publish = false
 crate-type = ["cdylib"]
 
 [dependencies]
-async-lock = "=3.4.2"
+async-lock = "=3.5.0"
 chatsounds = { git = "https://github.com/SpiralP/rust-chatsounds.git", tag = "v6.1.0", default-features = false, features = [
     "memory",
     "playback",
@@ -17,12 +17,12 @@ chatsounds = { git = "https://github.com/SpiralP/rust-chatsounds.git", tag = "v6
 ] }
 console_error_panic_hook = "=0.1.7"
 futures = "=0.3.34"
-getrandom = { version = "=0.4.3", features = ["wasm_js"] }
+getrandom = { version = "=0.4.4", features = ["wasm_js"] }
 js-sys = "=0.3.85"
 lazy_static = "=1.5.1"
-rand = "=0.10.4"
+rand = "=0.10.5"
 reqwest = "=0.13.5"
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.230", features = ["derive"] }
 serde-wasm-bindgen = "=0.6.5"
 # needs to match wasm-bindgen-cli's version in flake.nix
 wasm-bindgen = "=0.2.108"
