@@ -8,11 +8,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796463650,
-        "narHash": "sha256-CItXc6jAkG/TyWBHz/WyRelr0Yd4PbEM1DUsNiNYJmc=",
+        "lastModified": 1797869175,
+        "narHash": "sha256-AggZJ0dFiVVEQc7psz6aC2vbbAMOnYZglggbqMGJHn0=",
         "owner": "SpiralP",
         "repo": "chatsounds-cli",
-        "rev": "81d5391dfc9a3d5284c5f44cb710f71c8ae6dfa5",
+        "rev": "47ae822ac3074fef923279162f38c7b1dd60f4d3",
         "type": "github"
       },
       "original": {
@@ -38,11 +38,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796497007,
-        "narHash": "sha256-OLXAYm7X3o5DT6GcQrD/RzZ5EzR1gPrAja/KVTvVoYI=",
+        "lastModified": 1797783218,
+        "narHash": "sha256-H5FnbjfEJTvkQucHt5CnEaFY4FJnNf8LvGdkVTjKRNI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "3c1b4aef12b6d7161428c0a4caf721a9ebc69277",
+        "rev": "9412c2842aee838d1bcee360844529da829c1c21",
         "type": "github"
       },
       "original": {
