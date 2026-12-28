@@ -13,7 +13,7 @@ jobs:
     uses: ./.github/workflows/build.yml
 
   release:
-    uses: SpiralP/github-reusable-workflows/.github/workflows/release.yml@a5d795389a0c2762cd6e1506223de4097802467a # main
+    uses: SpiralP/github-reusable-workflows/.github/workflows/release.yml@ce8988653499fa8cf3f2f820ff728519eb384660 # main
     needs: build
     if: "${{ ! startsWith(github.event.head_commit.message, 'chore(release): ') }}"
     concurrency:
