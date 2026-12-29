@@ -1,6 +1,6 @@
 [package]
 name = "chatsounds-web"
-version = "2.2.40"
+version = "2.2.41"
 edition = "2021"
 publish = false
 
