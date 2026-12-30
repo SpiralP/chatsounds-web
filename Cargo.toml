@@ -8,8 +8,8 @@ publish = false
 crate-type = ["cdylib"]
 
 [dependencies]
-async-lock = "=3.4.2"
-chatsounds = { git = "https://github.com/SpiralP/rust-chatsounds.git", tag = "v6.1.0", default-features = false, features = [
+async-lock = "=3.5.0"
+chatsounds = { git = "https://github.com/SpiralP/rust-chatsounds.git", tag = "v6.1.1", default-features = false, features = [
     "memory",
     "playback",
     "vorbis",

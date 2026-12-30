@@ -35,9 +35,9 @@ dependencies = [
 
 [[package]]
 name = "async-lock"
-version = "3.4.2"
+version = "3.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "290f7f2596bd5b78a9fec8088ccd89180d7f9f55b94b0576823bbbdc72ee8311"
+checksum = "0876700b0d007ad25d5508865a4259c3af9af6d296bf663a0d586d0bc3369f6f"
 dependencies = [
  "event-listener",
  "event-listener-strategy",
@@ -169,8 +169,8 @@ dependencies = [
 
 [[package]]
 name = "chatsounds"
-version = "6.1.0"
-source = "git+https://github.com/SpiralP/rust-chatsounds.git?tag=v6.1.0#63c52bb0a2c9c99212882701dbcfd7e44f7db90e"
+version = "6.1.1"
+source = "git+https://github.com/SpiralP/rust-chatsounds.git?tag=v6.1.1#b0a74942bf36170fcf63180eafefd1b45d593aeb"
 dependencies = [
  "async-lock",
  "bytes",
@@ -1935,9 +1935,9 @@ checksum = "8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3"
 
 [[package]]
 name = "tracing"
-version = "0.1.44"
+version = "0.1.45"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100"
+checksum = "9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77"
 dependencies = [
  "pin-project-lite",
  "tracing-attributes",
